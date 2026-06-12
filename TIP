@@ -1,0 +1,1 @@
+- If the emulator crashes or is black, ensure 'Graphics' is set to 'Software' in AVD settings.
